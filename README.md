@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Amirhossein 👋
 
-<!--
-**amirhosein-cs/amirhosein-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student with a strong interest in **Backend Development** and software engineering.
 
-Here are some ideas to get you started:
+I'm currently focusing on learning and building projects with **Python and Django**, while improving my understanding of databases, APIs, Git, and backend development practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm always interested in learning new technologies, exploring different areas of computer science, and turning what I learn into practical projects.
+
+### 🚀 Currently Learning
+- Backend Development with Python & Django
+- REST APIs
+- Databases & SQL
+- Git & GitHub
+- Docker
+
+### 🎯 Goal
+
+My goal is to become a skilled **Backend Developer** and continue growing through real-world projects, continuous learning, and practical experience.
